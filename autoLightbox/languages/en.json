@@ -1,0 +1,7 @@
+{
+    "plugin-data":
+    {
+        "name": "🖼️ autoLightbox",
+        "description": "Automatically adds Lightbox to all images in content areas, gallery plugins not needed."
+    }
+}
