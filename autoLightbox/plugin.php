@@ -14,6 +14,10 @@ class autoLightbox extends Plugin
         function wrap_images_in_link($matches)
         {
             $img_tag = $matches[0]; // Cały tag <img>
+            // no replacement if css class "no-lightbox" is present
+            if (preg_match('/class\s*=\s*["\'][^"\']*no-lightbox[^"\']*["\']/i', $img_tag)) {
+                return $img_tag;
+            }
             preg_match('/src="([^"]+)"/', $img_tag, $src_match); // Wyszukaj src
             $src_url = $src_match[1]; // Pobierz url z src
             return '<a href="' . $src_url . '" class="glightbox">' . $img_tag . '</a>'; // Zwróć nowy kod z <a> wokół <img>
