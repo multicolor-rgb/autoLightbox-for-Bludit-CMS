@@ -1,5 +1,5 @@
-# Bludit Plugin: Autolighbox
-- A fork from the [autolighbox](https://github.com/multicolor-rgb/autoLightbox-for-Bludit-CMS/) bludit plugin. 
+# Bludit Plugin: Autolightbox
+- A fork from the [autolightbox](https://github.com/multicolor-rgb/autoLightbox-for-Bludit-CMS/) bludit plugin. 
 - Automatically adds Lightbox to all images in content areas, gallery plugins not needed.
 ## with extra functions:
 - works with bludit 3.22
